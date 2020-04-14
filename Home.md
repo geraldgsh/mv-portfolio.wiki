@@ -30,3 +30,6 @@ https://cobwwweb.com/how-to-use-netlify-forms-with-gatsby
 
 contact form;<br>
 https://formspree.io/
+
+Server Side Rendering;<br>
+https://medium.com/@mahesh_joshi/understanding-server-side-rendering-in-react-in-easy-way-d2984bb7aa51
