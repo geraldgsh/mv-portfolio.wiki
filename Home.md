@@ -33,3 +33,6 @@ https://formspree.io/
 
 Server Side Rendering;<br>
 https://medium.com/@mahesh_joshi/understanding-server-side-rendering-in-react-in-easy-way-d2984bb7aa51
+
+Next.js on Netlify;<br>
+https://dev.to/kozakrisz/deploy-nextjs-project-to-netlify-4bd5
