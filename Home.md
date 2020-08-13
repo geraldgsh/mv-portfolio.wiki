@@ -36,3 +36,6 @@ https://medium.com/@mahesh_joshi/understanding-server-side-rendering-in-react-in
 
 Next.js on Netlify;<br>
 https://dev.to/kozakrisz/deploy-nextjs-project-to-netlify-4bd5
+
+Add favicon on NExtJS;<br>
+https://stackoverflow.com/questions/56213019/how-to-add-a-favicon-to-a-next-js-static-site
