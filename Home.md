@@ -39,3 +39,6 @@ https://dev.to/kozakrisz/deploy-nextjs-project-to-netlify-4bd5
 
 Add favicon on NextJS;<br>
 https://stackoverflow.com/questions/56213019/how-to-add-a-favicon-to-a-next-js-static-site
+
+NextJS tutoria;;<br>
+https://www.youtube.com/watch?v=LbmW2OKIOWU
