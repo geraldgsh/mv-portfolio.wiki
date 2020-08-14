@@ -35,7 +35,7 @@ Server Side Rendering;<br>
 https://medium.com/@mahesh_joshi/understanding-server-side-rendering-in-react-in-easy-way-d2984bb7aa51
 
 Next.js on Netlify;<br>
-https://dev.to/kozakrisz/deploy-nextjs-project-to-netlify-4bd5
+https://www.netlify.com/blog/2020/06/10/2-ways-to-create-server-rendered-routes-using-next.js-and-netlify/
 
 Add favicon on NextJS;<br>
 https://stackoverflow.com/questions/56213019/how-to-add-a-favicon-to-a-next-js-static-site
