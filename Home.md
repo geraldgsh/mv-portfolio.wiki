@@ -40,5 +40,6 @@ https://www.netlify.com/blog/2020/06/10/2-ways-to-create-server-rendered-routes-
 Add favicon on NextJS;<br>
 https://stackoverflow.com/questions/56213019/how-to-add-a-favicon-to-a-next-js-static-site
 
-NextJS tutoria;;<br>
-https://www.youtube.com/watch?v=LbmW2OKIOWU
+NextJS tutorial;<br>
+https://www.youtube.com/watch?v=LbmW2OKIOWU <br>
+https://www.freecodecamp.org/news/the-next-js-handbook/
